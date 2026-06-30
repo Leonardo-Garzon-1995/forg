@@ -7,6 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(forg
     src/main.cpp
+    src/organizer.cpp
 )
 
 install(TARGETS forg
