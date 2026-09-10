@@ -13,7 +13,4 @@ int main(int argc, char* argv[]) {
     }
 
     organizeFolder(argv[1]);
-
-
-
 }
